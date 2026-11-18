@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hello, I'm Juan Castillo!
 
-<!--
-**jcastqa/jcastqa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Quality Assurance Professional
 
-Here are some ideas to get you started:
+I am an experienced Manual QA Tester with
+approximately five years of professional
+experience in software quality assurance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My experience includes:
+
+- Functional Testing
+- Regression Testing
+- Smoke Testing
+- End-to-End Testing
+- Test Case Development
+- Defect Reporting
+- Agile/Scrum Methodologies
+- Jira
+- Salesforce Testing
+
+## Currently Learning
+
+- Python
+- Selenium
+- Playwright
+- Git and GitHub
+- Test Automation
+
+## Featured QA Projects
+
+Coming Soon!
